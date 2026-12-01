@@ -1,0 +1,1 @@
+This folder is mounted into Grafana Alloy for the optional Maven-on-host run mode. Set `LOGGING_FILE_NAME` in each service process to write `order-service.log` or `payment-service.log` here. The normal Docker Compose run mode collects container stdout directly.
